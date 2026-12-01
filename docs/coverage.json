@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24",
+ "generated": "2026-12-01",
  "universe": 77,
  "results": [
   {
@@ -398,7 +398,7 @@
    "cik": 104169,
    "company": "Walmart Inc.",
    "sector": "general",
-   "period": "2026-07-31",
+   "period": "2026-10-31",
    "resolved": [
     "revenue",
     "cost_of_revenue",
@@ -2401,7 +2401,7 @@
    "ticker": "MU",
    "status": "ok",
    "cik": 723125,
-   "company": "Micron Technology, Inc.",
+   "company": "Micron Technology,\u00a0Inc.",
    "sector": "general",
    "period": "2026-09-03",
    "resolved": [
