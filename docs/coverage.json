@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-08",
  "universe": 77,
  "results": [
   {
@@ -2172,7 +2172,7 @@
    "cik": 1108524,
    "company": "Salesforce, Inc.",
    "sector": "general",
-   "period": "2026-07-31",
+   "period": "2026-10-31",
    "resolved": [
     "revenue",
     "cost_of_revenue",
