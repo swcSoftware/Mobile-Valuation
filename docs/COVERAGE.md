@@ -1,8 +1,13 @@
 # Concept-map coverage
 
-Generated 2026-12-15 by `scripts/coverage_probe.py` over 77 tickers (`scripts/universe.txt`), sector-aware. Regenerate after any change to the tag map; the weekly workflow fails if a company loses a concept it previously resolved.
+Generated 2026-12-21 by `scripts/coverage_probe.py` over 77 tickers (`scripts/universe.txt`), sector-aware. Regenerate after any change to the tag map; the weekly workflow fails if a company loses a concept it previously resolved.
 
-**77 valued · 0 not valued · 0 regressions**
+**77 valued · 0 not valued · 2 regressions**
+
+## ⚠ Regressions (concepts lost since the last run)
+
+- **AVGO**: gain_on_sale
+- **ORCL**: inventory
 
 ## Most frequently unresolved concepts
 
